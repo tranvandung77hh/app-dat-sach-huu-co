@@ -1,0 +1,6 @@
+{
+  "name": "Sàn Đất Sạch Hữu Cơ",
+  "description": "Marketplace đa nhà cung cấp cho đất sạch, giá thể, phân bón. Hỗ trợ guest checkout và escrow thanh toán 2 giai đoạn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
